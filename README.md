@@ -99,38 +99,6 @@ The PC-side application is responsible for:
 
 The following block diagram represents the complete hardware and software architecture. ![Block Diagram](https://raw.githubusercontent.com/saikiran-vutkuru/secure-bank-terminal/main/block%20diagram.jpeg)
 
-
-
-```mermaid
-flowchart LR
-    A["RFID Card"] --> B["RFID Reader"]
-    B -->|UART1| C["LPC2148 Microcontroller"]
-
-    D["4x4 Matrix Keypad"] --> C
-
-    C --> E["16x2 LCD Display"]
-    C --> F["Buzzer"]
-
-    C <-->|UART0| G["MAX232 / Serial Interface"]
-    G <-->|Serial Communication| H["PC / Linux System"]
-
-    H --> I["C Banking Database"]
-    I --> J["Users.txt"]
-    I --> K["Transactions.txt"]
-
-    classDef input fill:#D6EAF8,stroke:#2471A3,color:#154360,stroke-width:2px
-    classDef controller fill:#F9E79F,stroke:#B7950B,color:#784212,stroke-width:3px
-    classDef output fill:#D5F5E3,stroke:#229954,color:#145A32,stroke-width:2px
-    classDef communication fill:#E8DAEF,stroke:#884EA0,color:#512E5F,stroke-width:2px
-    classDef database fill:#FADBD8,stroke:#CB4335,color:#78281F,stroke-width:2px
-
-    class A,B,D input
-    class C controller
-    class E,F output
-    class G,H communication
-    class I,J,K database
-```
-
 ### Block Diagram Explanation
 
 | Component | Description |
