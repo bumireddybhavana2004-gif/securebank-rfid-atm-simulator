@@ -97,7 +97,9 @@ The PC-side application is responsible for:
 
 ## 📊 Block Diagram
 
-The following block diagram represents the complete hardware and software architecture.
+The following block diagram represents the complete hardware and software architecture. ![Block Diagram](https://raw.githubusercontent.com/saikiran-vutkuru/secure-bank-terminal/main/block%20diagram.jpeg)
+
+
 
 ```mermaid
 flowchart LR
